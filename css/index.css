@@ -16,6 +16,7 @@ body {
   font-size: 15px;
   font-family: "Poppins", sans-serif;
   color: var(--text-gray);
+  background-color: #d8d6d6;
 }
 .container {
   display: flex;
@@ -67,6 +68,8 @@ p {
   width: 100%;
   max-width: 22em;
   padding: 32px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1), 0 10px 20px rgba(0, 0, 0, 0.4);
+  background-color: var(--White);
 }
 svg {
   width: 4rem;
